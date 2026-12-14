@@ -1,0 +1,4 @@
+node_modules/
+.env
+
+//This prevents sensitive environment variables and installed dependencies from being committed to GitHub

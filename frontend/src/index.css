@@ -1,0 +1,81 @@
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* Light Theme */
+
+.light-theme {
+  background-color: #f3f4f6 !important;
+  color: #1f2937;
+}
+
+/* Main backgrounds and cards */
+
+.light-theme [class*="bg-[#0F0F19]"],
+.light-theme [class*="bg-[#151522]"],
+.light-theme [class*="bg-[#1E1E2E]"],
+.light-theme [class*="bg-[#1e1e2e]"] {
+  background-color: #ffffff !important;
+}
+
+/* Text colors */
+
+.light-theme .text-white {
+  color: #1f2937 !important;
+}
+
+.light-theme .text-gray-300 {
+  color: #374151 !important;
+}
+
+.light-theme .text-gray-400 {
+  color: #6b7280 !important;
+}
+
+.light-theme .text-gray-500 {
+  color: #6b7280 !important;
+}
+
+/* Keep white text on violet buttons */
+
+.light-theme [class*="bg-violet-"].text-white {
+  color: #ffffff !important;
+}
+
+/* Borders */
+
+.light-theme .border-gray-800,
+.light-theme .border-gray-700 {
+  border-color: #e5e7eb !important;
+}
+
+/* Input fields */
+
+.light-theme input,
+.light-theme textarea {
+  color: #1f2937;
+}
+
+.light-theme input::placeholder,
+.light-theme textarea::placeholder {
+  color: #9ca3af;
+}
+
+/* Dividers */
+
+.light-theme .border-t {
+  border-color: #e5e7eb;
+}
+
+/* Progress bar background */
+
+.light-theme .bg-gray-700 {
+  background-color: #e5e7eb !important;
+}
